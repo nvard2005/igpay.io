@@ -1,0 +1,16 @@
+@use 'common/variables.scss';
+@use 'common/basic.scss';
+@use 'common/header.scss';
+
+
+/* pages */
+@use 'pages/home.scss';
+@use 'pages/services.scss';
+@use 'pages/features.scss';
+@use 'pages/industries.scss';
+@use 'pages/aboutus.scss';
+@use 'pages/privacypolicy.scss';
+
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+

@@ -1,0 +1,361 @@
+@use '../common/variables' as *;
+
+
+.whatMotivates{
+    padding: 50px 0 60px 0;
+    @media(max-width:$bigTab){
+        padding-bottom: 30px;
+    }
+    .motivateHeader{
+        padding: 0 250px;
+        text-align: center;
+        margin-bottom: 40px;
+        @media(max-width:$bigTab){
+            padding: 0 50px;
+        }
+        h2{
+            margin: 0 0 10px;
+            line-height: 1;
+            color: #00ddbd;
+            @media(max-width:$bigMob){
+                margin: 0 0 20px;
+                font-size: 36px;
+            }
+        }
+        .subTtl{
+            font-size: 16px;
+            font-weight: 100;
+            line-height: 1.5;
+        }
+    }
+    ul{
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        li{
+            flex:1 0 23%;
+            margin: 0 1%;
+            padding: 100px 50px 30px;
+            cursor: default;
+            border-radius: 8px;
+            position: relative;
+            border:1px solid #eee;
+            @media(max-width:$bigTab){
+                flex:1 0 45%;
+                margin: 0 2.5% 5%;
+            }
+            &:hover{
+                background-color: #f7f7f7;
+                .ttl{
+                    color: #ff2270;
+                }
+            }
+            &::before{
+                content: '';
+                background: url('../images/sprite.png');
+                width: 50px;
+                height: 50px;
+                position: absolute;
+                left: 50%;
+                top: 30px;
+                margin-left: -25px;
+            }
+            &.trust{
+                &::before{
+                    background-position: -320px -460px;
+                }
+                &:hover{
+                    &::before{
+                        background-position: -320px -540px;
+                    }
+                }
+            }
+            &.integrity{
+                &::before{
+                    background-position: -410px -460px;
+                }
+                &:hover{
+                    &::before{
+                        background-position: -410px -540px;
+                    }
+                }
+            }
+            &.innovations{
+                &::before{
+                    background-position: -500px -460px;
+                }
+                &:hover{
+                    &::before{
+                        background-position: -500px -540px;
+                    }
+                }
+            }
+            &.specialities{
+                &::before{
+                    background-position: -590px -460px;
+                }
+                &:hover{
+                    &::before{
+                        background-position: -590px -540px;
+                    }
+                }
+            }
+            .contentHolder{
+                text-align: center;
+                line-height: 1.5;
+                .ttl{
+                    font-weight: 600;
+                    font-size: 16px;
+                    margin: 0 0 15px;
+                }
+                .subTxt{
+                    font-weight: 100;
+                    font-size: 14px;
+                    line-height: 1.8;
+                    margin: 0;
+                }
+            }
+        }
+    }
+}
+
+.aboutUsSmartRouting{
+    padding: 0 0 80px;
+    .smartRoutingSec{
+        background-color: #fafafa;
+        display: flex;
+    }
+    .smartImgSec{
+        width: 40%;
+        @media(max-width:$bigTab){
+            display: none;
+        }
+        img{
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+    }
+    .smartTxt{
+        width: 60%;
+        padding: 50px;
+        @media(max-width:$bigTab){
+            width: 100%;
+            padding: 30px;
+        }
+        @media(max-width:$bigMob){
+            text-align: center;
+        }
+        ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            li{
+                display: flex;
+                margin-bottom: 30px;
+                cursor: default;
+                &:last-child{
+                    margin: 0;
+                }
+                .smartIconSec{
+                    width: 90px;
+                    height: 90px;
+                    position: relative;
+                    @media(max-width:$bigMob){
+                        display: none;
+                    }
+                    &::before{
+                        content: '';
+                        background-color: #fff;
+                        border: 1px solid #eee;
+                        border-radius: 100%;
+                        width: 70px;
+                        height: 70px;
+                        z-index: 1;
+                        position: absolute;
+                        left: 0;
+                        top: 0;
+                    }
+                    &::after{
+                        content: '';
+                        width: 40px;
+                        height: 40px;
+                        background: url('../images/sprite.png');
+                        z-index: 1;
+                        position: absolute;
+                        left: 15px;
+                        top: 15px;
+                    }
+                    &.high{
+                        &::after{
+                            background-position: -290px -280px;   
+                            top: 25px;              
+                        }
+                    }
+                    &.superFast{
+                        &::after{
+                            background-position: -370px -280px;                 
+                        }
+                    }
+                    &.tech{
+                        &::after{
+                            background-position: -450px -280px;                 
+                        }
+                    }
+                }
+                &:hover{
+                    .high::before, .superFast::before, .tech::before{
+                        background-color: #00eecb;
+                        border-color: #fff;
+                    }
+                    .high::after{
+                        background-position: -310px -360px;
+                    }
+                    .superFast::after{
+                        background-position: -390px -360px;                 
+                    }
+                    .tech::after{
+                        background-position: -480px -360px;                 
+                    }
+                }
+                .smarTtxtSec{
+                    width: 100%;
+                    color: #333;
+                    padding:5px 0 0 20px;
+                    @media(max-width:$bigMob){
+                        padding:0;
+                    }
+                    .smartTtl{
+                        margin: 0 0 5px 0;
+                        font-weight: 600;
+                        font-size: 16px;
+                        color: #000;
+                    }
+                    .smartSubTxt{
+                        margin: 0;
+                        font-weight: 100;
+                        font-size: 14px;
+                        padding-right: 50px;
+                        @media(max-width:$bigMob){
+                            padding:0;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.howItWorks{
+    margin: 0 0 80px;
+    .howHeader{
+        text-align: center;
+        .smTtle{
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 10px 0;
+            line-height: 1;
+            color: #000;
+        }
+        h2{
+            color: #00ddbd;
+            margin: 0 0 30px 0;
+            line-height: 1;
+        }
+    }
+    .howContent{
+        text-align: center;
+        ul{
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            @media(max-width:$bigMob){
+                display: block;
+            }
+            li{
+                width: 33.33%;
+                padding: 0 50px;
+                position: relative;
+                @media(max-width:$bigMob){
+                    width: 100%;
+                    margin-bottom: 30px;
+                }
+                &:after{
+                    content: '---------------------------';
+                    position: absolute;
+                    top: 30px;
+                    right: -65px;
+                    color: #ddd;
+                    @media(max-width:$bigMob){
+                        display: none;
+                    }
+                }
+                &:before{
+                    content: '';
+                    position: absolute;
+                    top: 32px;
+                    right: -10px;
+                    width: 25px;
+                    height: 21px;
+                    color: #ddd;
+                    background: url('../images/sprite.png');
+                    background-position: -330px -630px;
+                    z-index: 2;
+                    @media(max-width:$bigMob){
+                        display: none;
+                    }
+                }
+                &:last-child{
+                    &:after, &:before{
+                        content: '';
+                        background: none;
+                    }
+                }
+                .stepTtl{
+                    font-size: 16px;
+                    font-weight: 600;
+                    color: #ff2270;
+                    margin: 0 0 10px;
+                    position: relative;
+                    padding-top: 120px;
+                    &::before{
+                        content: '';
+                        position: absolute;
+                        top: 0;
+                        left: 50%;
+                        margin-left: -52px;
+                        width: 104px;
+                        height: 104px;
+                        background: url(../images/sprite.png);
+                    }
+                    &.one{
+                        &::before{
+                            background-position: -330px -680px;
+                        }                        
+                    }
+                    &.two{
+                        &::before{
+                            background-position: -470px -680px;
+                        }                        
+                    }
+                    &.three{
+                        &::before{
+                            background-position: -610px -680px;
+                        }                        
+                    }
+                }
+                .stepTxt{
+                    margin: 0;
+                    line-height: 1.8;
+                }
+            }
+        }   
+    }  
+}
+
+
+  
+      

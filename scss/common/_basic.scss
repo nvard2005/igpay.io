@@ -1,0 +1,207 @@
+@use '../common/variables' as *;
+
+body{
+    margin: 80px 0 0 0;
+    font-family: "Open Sans", sans-serif;
+    font-style: normal;
+    font-size: 15px;
+}
+*{
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+*, :after, :before {
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+img{
+    display: block;
+    max-width: 100%;
+}
+.wrapper{
+    max-width: 1400px;
+    margin: 0 auto;
+    position: relative;
+    @media(max-width:$hd){
+        max-width: 1240px;
+    }
+    @media(max-width:1400px){
+        max-width: 1200px;
+    }
+    @media(max-width:1300px){
+        max-width: 1150px;
+    }
+    @media(max-width:1050px){
+        max-width: 94%;
+    }
+}
+::selection{
+    background-color: #00dbbb;
+    color: #fff;
+}
+
+.subTtl{
+    font-size: 34px;
+    color: #000;
+    font-weight: 400;
+    text-align: center;
+    line-height: 1;
+    margin: 0;
+    @media(max-width:$hdSm){
+        font-size: 24px;
+    }
+    @media(max-width:$smTab){
+        font-size: 18px;
+        font-weight: 100;
+    }
+}
+.mainTtl{
+    margin: 10px 0 40px;
+    font-size: 60px;
+    color: #00ddbd;
+    font-weight:100;
+    text-align: center;
+    line-height: 1;
+    @media(max-width:$hdSm){
+        font-size: 46px;
+    }
+    @media(max-width:$smTab){
+        font-size: 40px;
+    }
+    @media(max-width:$bigMob){
+        font-size: 34px;
+        font-weight: 600;
+    }
+}
+
+/* inner pages styles */
+.innerBannerBg{
+    position: relative;
+    min-height: 649px;
+    @media(max-width:$bigMob){
+        min-height: 400px;
+    }
+    &::before{
+        content: '';
+        background-color: rgba(0,0,0,.7);
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+    }
+    .wrapper{
+        padding: 50px 0;
+        height: 649px;
+        z-index: 1;
+        @media(max-width:$bigMob){
+            height: 400px;
+        }
+    }
+}
+.pageBannerTtl{
+    font-size: 100px;
+    font-weight: 100;
+    line-height: 1;
+    color:#00db99;
+    margin: 0;
+    position: absolute;
+    right: 50px;
+    bottom: -10px;
+    letter-spacing: 1rem;
+    text-align: right;
+    @media(max-width:$bigMob){
+        font-size: 50px;
+        right: 0;
+        bottom: 0;
+        letter-spacing: .5rem;
+    }
+}
+.txtSec{
+    color: #fff;
+    padding-left: 50px;
+    @media(max-width:$bigMob){
+        padding-left: 20px;
+    }    
+    .ttlOne{
+        font-size: 18px;
+        font-weight: 400;
+        padding: 100px 0 0 0;
+        margin: 0;
+        @media(max-width:$bigMob){
+            padding:0;
+        }
+    }
+    .ttlTwo{
+        margin: 40px 0 0 0;
+        position: relative;
+        &:before{
+            content: '';
+            width: 70px;
+            height: 3px;
+            background-color: #04d4b6;
+            position: absolute;
+            top: -5px;
+            left: 0;
+            @media(max-width:$bigMob){
+                top: -10px;
+            }
+        }
+        p{
+            font-size: 34px;
+            font-weight: 100;
+            margin: 0;
+            letter-spacing: .05rem;
+            @media(max-width:$bigMob){
+                font-size: 24px;
+            }
+            span{
+                display: inline-block;
+                padding-right: 30px;
+                @media(max-width:$smTab){
+                    padding-right: 10px;
+                }
+            }
+        }
+    }
+    .paraTxt{
+        max-width: 50%;
+        margin: 20px 0 0 0;
+        @media(max-width:$bigTab){
+            max-width: 80%;
+        }
+        @media(max-width:$smTab){
+            max-width: 90%;
+        }
+        @media(max-width:$bigMob){
+            display: none;
+        }
+        p{
+            font-size: 15px;
+            line-height: 1.8;
+            margin: 0;
+            letter-spacing: .05rem;
+            font-weight: 100;
+        }
+    }
+}
+h2{
+    text-align: center;
+    margin: 0 0 40px;
+    padding: 0;
+    font-weight: 100;
+    font-size: 50px;
+    @media(max-width:$bigMob){
+        font-size: 36px;
+    }
+    @media(max-width:$mdMob){
+        font-size: 30px;
+        font-weight: 600;
+    }
+}
+

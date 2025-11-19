@@ -1,0 +1,203 @@
+@use '../common/variables' as *;
+
+.featuresPage{
+    .featuresBanner{
+        background: url(../images/features-bg.jpg) no-repeat;
+    }
+    .specialFeatures{
+        margin: 70px 0 100px 0;
+        @media(max-width:$bigMob){
+            margin: 70px 0 50px 0;
+        }        
+        .secBg{
+            background: url(../images/features-bg-2.jpg) no-repeat;
+            height: 600px;
+            width: 100%;
+            position: relative;
+            @media(max-width:$bigMob){
+                height: auto;
+                background: #000;
+            }
+            &:before{
+                content: "";
+                background-color: rgba(0, 0, 0, 0.7);
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: 100%;
+                @media(max-width:$bigMob){
+                    display: none;
+                }
+            }
+            .ttlTxt{
+                .igPayTxt{
+                    color: #000;
+                    font-size: 80px;
+                    position: absolute;
+                    right: 20px;
+                    top: -88px;
+                    font-weight:100;
+                    text-transform: uppercase;
+                }
+                .featuresTxt{
+                    color: #fff;
+                    font-size: 40px;
+                    position: absolute;
+                    right: 20px;
+                    top: -12px;
+                    font-weight:100;
+                }
+            }
+            .blueSec{
+                background: linear-gradient(-45deg, #de57f2, #01dcc0, #06b0ff, #47e9f3);
+                background-size: 400% 400%;
+                animation: gradientfeatures 10s ease infinite;
+                width: 30%;
+                height: 100%;
+                position: absolute;
+                left: 0;
+                top: 0;
+                padding: 80px 40px 80px 30px;
+                color: #fff;
+                @media(max-width:$smTab){
+                    padding: 20px;
+                }
+                @media(max-width:$bigMob){
+                    position: static;
+                    width: 100%;
+                    padding: 70px 30px 30px 30px;
+                }
+                .blueRows{
+                    padding-left: 70px;
+                    margin-bottom: 60px;
+                    @media(max-width:$bigTab){
+                        padding-left: 0;
+                        margin-bottom: 40px;
+                    }
+                    @media(max-width:$smTab){
+                        margin-bottom: 30px;
+                    }
+                    &:last-child{
+                        margin: 0;
+                    }
+                }
+            }
+            .blueRows{
+                .ttl{
+                    font-size: 14px;
+                    font-weight: 600;
+                    margin: 0 0 5px;
+                    line-height: 1.4;
+                    position: relative;
+                    &::before{
+                        content: '';
+                        width: 30px;
+                        height: 30px;
+                        position: absolute;
+                        left: -50px;
+                        top: 5px;
+                        background: url('../images/sprite.png') no-repeat;
+                        @media(max-width:$bigTab){
+                            display: none;
+                        }
+                    }
+                    &.one::before{
+                        background-position: -190px -190px;
+                    }
+                    &.two::before{
+                        background-position: -250px -190px;
+                    }
+                    &.three::before{
+                        background-position: -310px -190px;
+                    }
+                }
+                .subTxt{
+                    font-size: 14px;
+                    margin: 0;
+                    line-height: 1.4;
+                }
+            }
+            .mainTxt{
+                width: 70%;
+                position: absolute;
+                right: 0%;
+                top: 0;
+                padding: 100px;
+                color: #fff;
+                @media(max-width:$bigTab){
+                    padding: 50px;
+                }
+                @media(max-width:$bigMob){
+                    position: static;
+                    width: 100%;
+                    padding: 30px;
+                }
+                .oneTxt, .twoTxt, .threeTxt, .fourTxt{
+                    line-height: 1;
+                    font-weight: 100;
+                }
+                .oneTxt{
+                    margin:30px 0 30px;
+                    @media(max-width:$bigMob){
+                        margin: 0 0 20px;
+                    }
+                }
+                .twoTxt{
+                    margin: 0 0 10px;
+                    font-size: 50px;
+                    @media(max-width:$bigTab){
+                        font-size: 30px;
+                    }
+                }
+                .threeTxt{
+                    margin: 0 0 30px;
+                    font-size: 15px;
+                    line-height: 1.5;
+                }
+                .fourTxt{
+                    font-size: 24px;
+                    font-style: italic;
+                    color: #29ffe0;
+                    @media(max-width:$bigTab){
+                        font-size: 18px;
+                    }
+                }
+            }
+            .greenBtn{
+                background-image: linear-gradient(0, #15b5a0, #00dbbb);
+                padding: 20px 60px;
+                color: #fff;
+                border-radius: 4px;
+                border: 1px solid #4ee4ce;
+                box-shadow: inset 0 0 10px 0 #00b8a0;
+                position: absolute;
+                right: 50px;
+                bottom: 50px;
+                @media(max-width:$bigMob){
+                    position: static;
+                    display: block;
+                    text-align: center;
+                    padding: 20px;
+                    border-radius: 0;
+                }
+                &:hover{
+                    background-image: linear-gradient(0, #10a793, #00edca);
+                    box-shadow: inset 0 0 15px 0 #009b87;
+                }
+            }
+        }
+    }
+}
+
+@keyframes gradientfeatures {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}

@@ -1,0 +1,208 @@
+@use '../common/variables' as *;
+
+.servicesPage{
+    .servicesBanner{
+        background: url(../images/services-bg.jpg) no-repeat top right;
+    }
+    .empowers{
+        padding: 70px 0 20px;
+        @media(max-width:$bigMob){
+            padding: 40px 0 20px;
+        }
+        .empowersTxt{
+            ul{
+                list-style: none;
+                margin: 0;
+                padding: 0;
+                display: flex;
+                flex-wrap: wrap;
+                li{
+                    display: flex;
+                    flex: 1 0 33.33%;
+                    padding-bottom: 30px;
+                    padding-right: 30px;
+                    @media(max-width:$bigTab){
+                        flex: 1 0 50%;
+                    }
+                    @media(max-width:$bigMob){
+                        flex: 1 0 100%;
+                        padding-right: 0;
+                    }
+                    &:nth-child(3), &:nth-child(6){
+                        padding-right: 0;
+                    }
+                    &:nth-child(2), &:nth-child(4), &:nth-child(6){
+                        @media(max-width:$bigTab){
+                            padding-right: 0;
+                        }
+                    }
+                        // &:nth-child(1){
+                    //     padding-right: 50px;
+                    // }
+                    // &:nth-child(2){
+                    //     padding-left: 25px;
+                    //     padding-right: 25px;
+                    // }
+                    // &:nth-child(3){
+                    //     padding-left: 50px;
+                    // }
+                    .iconTxtSec{
+                        display: flex;
+                        .icon{
+                            text-align: left;
+                            span{
+                                width: 50px;
+                                height: 50px;
+                                display: inline-block;
+                                margin-right: 30px;
+                                background: url(../images/sprite.png) no-repeat;
+                                width: 43px;
+                                height: 43px;
+                                @media(max-width:$bigTab){
+                                    margin-right: 20px;
+                                }
+                                &.risk{
+                                    background-position: -170px -115px;
+                                }
+                                &.ecom{
+                                    background-position: -240px -115px;
+                                }
+                                &.chargeBack{
+                                    background-position: -310px -115px;
+                                }
+                                &.highRisk{
+                                    background-position: -380px -115px;
+                                }
+                                &.pro{
+                                    background-position: -450px -115px;
+                                }
+                                &.tranz{
+                                    background-position: -520px -115px;
+                                }
+                            }
+                        }
+                        .txt{
+                            .ttl{
+                                font-size: 16px;
+                                font-weight: 700;
+                                margin: 0 0 10px;
+                                line-height: 1;
+                            }
+                            .subTxt{
+                                font-size: 14px;
+                                color: #666;
+                                margin: 0;
+                                line-height: 1.5;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    .presentServices{
+        text-align: center;
+        margin-bottom: 140px;
+        color: #fff;
+        @media(max-width:$smTab){
+            margin-bottom: 200px;
+        }
+        @media(max-width:$bigMob){
+            margin-bottom: 350px;
+        }
+        .bgColor{
+            background: linear-gradient(-45deg, #e65df2, #10dfa2, #06e5ff, #04d4b6);
+            background-size: 400% 400%;
+            animation:gradientServices 15s ease infinite;
+            padding: 50px;
+            border-radius: 4px;
+            @media(max-width:$bigMob){
+                padding: 50px 20px;
+            }
+        }
+        h2{
+            margin: 0 0 10px;
+        }
+        p{
+            margin: 0 0 70px 0;
+            padding: 0 15%;
+            font-size: 18px;
+            font-weight: 100;
+            @media(max-width:$bigTab){
+                padding: 0 5%;
+            }
+            @media(max-width:$bigMob){
+                padding: 0 2%;
+                font-size: 15px;
+                line-height: 1.8;
+            }
+        }
+        .industries{
+            ul{
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                display: flex;
+                flex-wrap: wrap;
+                background-color: #fff;
+                border-radius: 4px;
+                position: absolute;
+                left: 5%;
+                bottom: -60px;
+                width: 90%;
+                border: 1px solid #eee;
+                @media(max-width:$bigTab){
+                    width: 96%;
+                    left: 2%;
+                }
+                @media(max-width:$smTab){
+                    bottom: -160px;
+                }
+                @media(max-width:$bigMob){
+                    width: 90%;
+                    left: 5%;
+                    bottom: -300px;
+                }
+                li{
+                    width: 16.66%;
+                    border-right: 1px solid #eee;
+                    color: #233137;
+                    padding:40px 20px;
+                    font-size: 16px;
+                    font-weight: 700;
+                    @media(max-width:$smTab){
+                        flex: 1 0 33.33%;
+                    }
+                    @media(max-width:$bigMob){
+                        flex: 1 0 50%;
+                    }
+                    &:last-child{
+                        border: 0;
+                    }
+                    &:nth-child(4), &:nth-child(5), &:nth-child(6){
+                        @media(max-width:$smTab){
+                            border-top: 1px solid #eee;
+                        }
+                    }
+                    &:nth-child(3){
+                        @media(max-width:$bigMob){
+                            border-top: 1px solid #eee;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@keyframes gradientServices {
+	0% {
+		background-position: 0% 50%;
+	}
+	50% {
+		background-position: 100% 50%;
+	}
+	100% {
+		background-position: 0% 50%;
+	}
+}

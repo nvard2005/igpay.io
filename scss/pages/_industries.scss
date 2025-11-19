@@ -1,0 +1,47 @@
+@use '../common/variables' as *;
+
+.industriesBanner{
+    background: url(../images/industries-bg.jpg) no-repeat top right;
+}
+.merchantList{
+    padding: 70px 0;
+    .industriesTable{
+        border-top: 1px solid #eee;
+        border-left: 1px solid #eee;
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        margin: 0;
+        padding: 0;
+        li{
+            flex: 1 0 33.33%;
+            border-right: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            text-align: center;
+            padding:30px 15px;
+            cursor: default;
+            color: #333;
+            font-size: 15px;
+            font-weight: 100;
+            @media(max-width:$bigTab){
+                flex: 1 0 50%;
+                padding:20px 15px;
+            }
+            @media(max-width:$bigMob){
+                flex: 1 0 100%;
+                font-size: 14px;
+                font-weight: 600;
+                padding:20px 10px;
+            }
+            @media(max-width:$smMob){
+                font-size: 13px;
+            }
+            &:hover{
+                // box-shadow: 0 0 5px rgba(0, 0, 0, 0.25);
+                color: #fff;
+                background-color: #00ddbd;
+                font-weight: 600;
+            }
+        }
+    }
+}
